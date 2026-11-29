@@ -7,7 +7,7 @@ body,
   height: 100%;
   background: #000;
   overflow: hidden;
-  touch-action: none;
+  touch-action: pinch-zoom;
   user-select: none;
   -webkit-user-select: none;
 }
