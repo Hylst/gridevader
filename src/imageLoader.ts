@@ -11,7 +11,7 @@ export interface LevelHDImage {
 export const LEVEL_IMAGES: LevelHDImage[] = [
   { id: 1, name: "Coucher de soleil Synthwave", src: "./images/level1.webp", img: null, loaded: false },
   { id: 2, name: "Forêt Cybernétique Mystique",  src: "./images/level2.webp", img: null, loaded: false },
-  { id: 3, name: "Mégapole Cyberpunk Néon",       src: "./images/level3.webp", img: null, loaded: false },
+  { id: 3, name: "Mégapole de nuit",       src: "./images/level3.webp", img: null, loaded: false },
   { id: 4, name: "Pyramides du Désert de Données", src: "./images/level4.webp", img: null, loaded: false },
   { id: 5, name: "Nébuleuse et Monolitithe",     src: "./images/level5.webp", img: null, loaded: false },
   { id: 6, name: "Caverne de Glace Haute Tech",  src: "./images/level6.webp", img: null, loaded: false },
